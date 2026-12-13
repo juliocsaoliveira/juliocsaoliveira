@@ -1,6 +1,6 @@
 # Julio Oliveira
 
-Analytics Engineer working remotely from Brazil. I build dbt models
+Product Analytics Engineer working remotely from Brazil. I build dbt models
 and semantic layers that let Marketing and Product teams answer their own questions,
 and I own the metric definitions behind them.
 
